@@ -86,3 +86,5 @@ Released under the [MIT License](LICENSE), preserving the original upstream MIT 
 Made with ❤️ by [FIQTOR](https://github.com/FIQTOR)
 
 </div>
+
+- **Saweria:** https://saweria.co/fiqtor
