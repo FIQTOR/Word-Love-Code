@@ -74,6 +74,8 @@ If this little page helped you say something you couldn't put into words, you ca
 <div align="center">
 
 <a href="https://www.buymeacoffee.com/fiqtor" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="200" /></a>
+&nbsp;&nbsp;
+<a href="https://saweria.co/fiqtor" target="_blank"><img src="https://img.shields.io/badge/Saweria-Support_Developer-FAAD14?style=for-the-badge&logo=ko-fi&logoColor=black" alt="Saweria" height="45" /></a>
 
 </div>
 
@@ -86,5 +88,3 @@ Released under the [MIT License](LICENSE), preserving the original upstream MIT 
 Made with ❤️ by [FIQTOR](https://github.com/FIQTOR)
 
 </div>
-
-- **Saweria:** https://saweria.co/fiqtor
